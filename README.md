@@ -6,8 +6,14 @@
 ### Cisco Certified | Cybersecurity | Ethical Hacker
 
 *Hackers don't break in, they log in*
-
+<img src="https://komarev.com/ghpvc/?username=Encryption-Enchanter&label=Profile%20views&color=red&style=flat" />
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58C688&center=true&vCenter=true&width=1000&lines=abf5dacd019d2229174f1daa9e62852554ab1b955fe6ae6bbbb214bab611f6f5" />
+
+### 📊 GitHub Stats
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=dark&hide_border=true" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=github_dark" />
 
 </div>
 
@@ -27,6 +33,12 @@
 | :---: | :---: | :---: |
 | <a href="https://www.credly.com/badges/02face37-8fa0-46d4-ab15-fb1e2bb97724"><img src="https://images.credly.com/size/340x340/images/441578ec-c0f3-46cc-95fc-86b27e90cf4f/image.png" width="120"></a><br>**Junior Cybersecurity Analyst**<br>Issued Jun 29, 2026<br>[Verify](https://www.credly.com/badges/02face37-8fa0-46d4-ab15-fb1e2bb97724) | <a href="https://www.credly.com/badges/548c8cfb-7c64-4646-91a4-d219de50a424"><img src="https://images.credly.com/size/340x340/images/5d5ac32b-d239-42b8-9665-8a921dc3ab47/image.png" width="120"></a><br>**Cyber Threat Management**<br>Issued Jun 29, 2026<br>[Verify](https://www.credly.com/badges/548c8cfb-7c64-4646-91a4-d219de50a424) | <a href="https://www.credly.com/badges/9b9766f0-fb8c-49ec-b34c-48bf6f788001"><img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="120"></a><br>**Network Defense**<br>Issued Jun 19, 2026<br>[Verify](https://www.credly.com/badges/9b9766f0-fb8c-49ec-b34c-48bf6f788001) |
 | <a href="https://www.credly.com/badges/e74e6831-0acc-44f9-8125-66f29bdc4e3f"><img src="https://images.credly.com/size/340x340/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="120"></a><br>**Endpoint Security**<br>Issued Jun 4, 2026<br>[Verify](https://www.credly.com/badges/e74e6831-0acc-44f9-8125-66f29bdc4e3f) | <a href="https://www.credly.com/badges/81de56ec-992a-4b3a-8db6-6d72b09f228b"><img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="120"></a><br>**Introduction to Cybersecurity**<br>Issued May 8, 2026<br>[Verify](https://www.credly.com/badges/81de56ec-992a-4b3a-8db6-6d72b09f228b) | <a href="https://www.credly.com/badges/4a1976ff-67ba-48a1-bfc7-6d625a949c09"><img src="https://images.credly.com/size/340x340/images/11a35743-6bcd-4406-83cd-bf74d1c8f646/image.png" width="120"></a><br>**Engaging Stakeholders for Success**<br>Issued Sep 1, 2026<br>[Verify](https://www.credly.com/badges/4a1976ff-67ba-48a1-bfc7-6d625a949c09) |
+
+### 🛡️ Fortinet - Network Security Expert (NSE)
+| | | |
+| :---: | :---: | :---: |
+| <a href="https://www.credly.com/badges/5c9ee908-8c03-45d0-b879-f399fc3aad39"><img src="https://images.credly.com/size/340x340/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="120"></a><br> **NSE 1 - Fortinet NSE 1 Certified in Cybersecurity**<br>Issued Nov 26, 2026<br>[Verify](https://www.credly.com/badges/5c9ee908-8c03-45d0-b879-f399fc3aad39) | <a href="https://www.credly.com/badges/1fefee67-af20-4def-81dc-e662e58246ef"><img src="https://images.credly.com/size/340x340/images/a30952f3-f354-4233-b02a-690ffe95d190/blob" width="120"></a><br>**NSE 2 - Fortinet NSE 2 Certified in Cybersecurity**<br>Issued Nov 30, 2026<br>[Verify](https://www.credly.com/badges/1fefee67-af20-4def-81dc-e662e58246ef) | <a href="https://www.credly.com/badges/4ed2be52-4094-4340-bb8c-82c8cbe2897b"><img src="https://images.credly.com/size/340x340/images/7ca06297-1543-4ed2-b9fc-7f0af8635700/blob" width="120"></a><br>**NSE 3 - Fortinet NSE 3 Certified in Cybersecurity**<br>Issued Dec 9, 2026<br>[Verify](https://www.credly.com/badges/4ed2be52-4094-4340-bb8c-82c8cbe2897b) |
+| <a href="https://www.credly.com/badges/dc40f07d-5a5f-46a7-8eb2-ead4c1c644da"><img src="https://images.credly.com/size/340x340/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="120"></a><br> **NSE 1 - Fortinet Cybersecurity and Cloud Fundamentals 1.0**<br>Issued Nov 26, 2026<br>[Verify](https://www.credly.com/badges/dc40f07d-5a5f-46a7-8eb2-ead4c1c644da) | <a href="https://www.credly.com/badges/348b782d-915b-429e-af79-8fc2aadc5974"><img src="https://images.credly.com/size/340x340/images/4fc5467f-f84d-43e6-b823-13b6be3e80f6/blob" width="120"></a><br>**NSE 2 - Introduction to the Next Generation Firewall 1.0**<br>Issued Nov 30, 2026<br>[Verify](https://www.credly.com/badges/348b782d-915b-429e-af79-8fc2aadc5974) | <a href="https://www.credly.com/badges/2b150da8-d67e-4f2e-ac7c-9ff053f38c3c"><img src="https://images.credly.com/size/340x340/images/453a3ef3-b400-4840-91b1-2f1f5157e015/blob" width="120"></a><br>**NSE 3 - Fortinet FortiGate 7.6 Operator**<br>Issued Dec 9, 2026<br>[Verify](https://www.credly.com/badges/2b150da8-d67e-4f2e-ac7c-9ff053f38c3c) |
 
 ### 🌐 Networking & Systems
 
