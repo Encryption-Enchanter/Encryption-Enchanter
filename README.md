@@ -11,9 +11,9 @@
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=dark&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=highcontrast&hide_border=true" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=github_dark&animation=load" />
 
 </div>
 
