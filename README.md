@@ -9,13 +9,6 @@
 <img src="https://komarev.com/ghpvc/?username=Encryption-Enchanter&label=Profile%20views&color=red&style=flat" />
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58C688&center=true&vCenter=true&width=1000&lines=abf5dacd019d2229174f1daa9e62852554ab1b955fe6ae6bbbb214bab611f6f5" />
 
-### 📊 GitHub Stats
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=highcontrast&hide_border=true" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=highcontrast&animation=rgb-soft" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=&animation=rgb-soft&text_color=25db00&bg_color=000000&icon_color=149d02" />
 
 </div>
 
@@ -57,6 +50,14 @@
 | <a href="https://www.credly.com/badges/ecc68319-de8f-4094-8da0-1ade492665f8"><img src="https://images.credly.com/size/340x340/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" width="120"></a><br>**Introduction to IoT**<br>Issued Oct 22, 2026<br>[Verify](https://www.credly.com/badges/ecc68319-de8f-4094-8da0-1ade492665f8) | | |
 
 ---
+
+### 📊 GitHub Stats
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=highcontrast&hide_border=true" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=highcontrast&animation=rgb-soft" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=&animation=rgb-soft&text_color=25db00&bg_color=000000&icon_color=149d02" />
 
 ### 📫 Contact
 | GitHub: @Encryption-Enchanter | Credly: [See all my badges verifyed](https://www.credly.com/users/radu-valentin-petcu/badges/credly) |
