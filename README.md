@@ -13,7 +13,9 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=highcontrast&hide_border=true" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=github_dark&animation=load" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=highcontrast&animation=rgb-soft" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=&animation=rgb-soft&text_color=25db00&bg_color=000000&icon_color=149d02" />
 
 </div>
 
