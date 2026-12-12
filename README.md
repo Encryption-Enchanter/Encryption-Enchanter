@@ -71,6 +71,8 @@
 
 ### 🎮 Gaming — CUTZOO
 
+<img src="cutzoo-trilogia-poster.webp" alt="CUTZOO — Trilogia" width="420"/>
+
 🐺 **YouTube:** [CUTZOO (@Cutzoo10)](https://www.youtube.com/@Cutzoo10) — long-form story playthroughs, no commentary, no facecam. Just the pure story.
 
 *Hunt the story. Fear the silence.*
