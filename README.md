@@ -51,16 +51,6 @@
 | <a href="https://www.credly.com/badges/856b82c2-de03-413a-b224-ca2e83a4bc46"><img src="https://images.credly.com/size/340x340/images/fa29f782-3029-44f9-9fb1-631c3278a68a/blob" width="120"></a><br>**AI Fundamentals - Cisco**<br>Issued Oct 1, 2026<br>[Verify](https://www.credly.com/badges/856b82c2-de03-413a-b224-ca2e83a4bc46)|<a href="https://www.credly.com/badges/c5220224-59d3-4ddc-8087-c81ca002404a"><img src="https://images.credly.com/size/340x340/images/e0644ccc-dd87-4e27-82e4-0facf461cd1f/AI_20Fundamentals_20Foundations_20for_20Understanding_20AI.png" width="120"></a><br>**AI Fundamentals - IBM**<br>Issued Oct 1, 2026<br>[Verify](https://www.credly.com/badges/c5220224-59d3-4ddc-8087-c81ca002404a) | <a href="https://www.credly.com/badges/831e1af5-3ef3-4678-87e6-93822d910477"><img src="https://images.credly.com/size/340x340/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="120"></a><br>**Introduction to Modern AI**<br>Issued Sep 16, 2026<br>[Verify](https://www.credly.com/badges/831e1af5-3ef3-4678-87e6-93822d910477) |
 | <a href="https://www.credly.com/badges/ecc68319-de8f-4094-8da0-1ade492665f8"><img src="https://images.credly.com/size/340x340/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" width="120"></a><br>**Introduction to IoT**<br>Issued Oct 22, 2026<br>[Verify](https://www.credly.com/badges/ecc68319-de8f-4094-8da0-1ade492665f8) | | |
 
----
-
-### 📊 GitHub Stats
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=tokyonight&animation=rgb-soft" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=tokyonight&animation=rgb-soft&text_color=ff8c1a&bg_color=0d1117&icon_color=ff6a00" />
-
   </div>
 
 ---
@@ -76,6 +66,20 @@
 *Hunt the story. Fear the silence.*
 
 🐺 **YouTube:** [CUTZOO (@Cutzoo10)](https://www.youtube.com/@Cutzoo10) — long-form story playthroughs, no commentary, no facecam. Just the pure story.
+
+</div>
+
+---
+
+<div align="center">
+
+### 📊 GitHub Stats
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=tokyonight&animation=rgb-soft" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=tokyonight&animation=rgb-soft&text_color=ff8c1a&bg_color=0d1117&icon_color=ff6a00" />
 
 </div>
 
