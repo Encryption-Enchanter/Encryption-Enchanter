@@ -1,13 +1,13 @@
 <div align="center">
 
-![Banner](banner.gif)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a0f00,100:ff6a00&height=220&section=header&text=Encryption-Enchanter&fontSize=42&fontColor=ff8c1a&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Ethical%20Hacker%20%7C%20CUTZOO%20%F0%9F%90%BA&descAlignY=58&descSize=18" width="100%"/>
 <br>
 
 ### Cisco Certified | Cybersecurity | Ethical Hacker
 
 *Hackers don't break in, they log in*
-<img src="https://komarev.com/ghpvc/?username=Encryption-Enchanter&label=Profile%20views&color=red&style=flat" />
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58C688&center=true&vCenter=true&width=1000&lines=abf5dacd019d2229174f1daa9e62852554ab1b955fe6ae6bbbb214bab611f6f5" />
+<img src="https://komarev.com/ghpvc/?username=Encryption-Enchanter&label=Profile%20views&color=ff6a00&labelColor=0d1117&style=flat" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF8C1A&center=true&vCenter=true&width=1000&lines=abf5dacd019d2229174f1daa9e62852554ab1b955fe6ae6bbbb214bab611f6f5" />
 
 
 </div>
@@ -53,11 +53,11 @@
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=highcontrast&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Encryption-Enchanter&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=highcontrast&animation=rgb-soft" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encryption-Enchanter&theme=tokyonight&animation=rgb-soft" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=&animation=rgb-soft&text_color=25db00&bg_color=000000&icon_color=149d02" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Encryption-Enchanter&theme=tokyonight&animation=rgb-soft&text_color=ff8c1a&bg_color=0d1117&icon_color=ff6a00" />
 
 ### 📫 Contact
 | GitHub: @Encryption-Enchanter | Credly: [See all my badges verifyed](https://www.credly.com/users/radu-valentin-petcu/badges/credly) |
@@ -72,3 +72,5 @@
 > *Hunt the story. Fear the silence.*
 
 🪓 **Joacă:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a00,50:1a0f00,100:0d1117&height=120&section=footer" width="100%"/>
