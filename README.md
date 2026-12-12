@@ -62,3 +62,13 @@
 ### 📫 Contact
 | GitHub: @Encryption-Enchanter | Credly: [See all my badges verifyed](https://www.credly.com/users/radu-valentin-petcu/badges/credly) |
   </div>
+
+---
+
+### 🎮 Gaming — CUTZOO
+
+🐺 **YouTube:** [CUTZOO (@Cutzoo10)](https://www.youtube.com/@Cutzoo10) — long-form story playthroughs, no commentary, no facecam. Just the pure story.
+
+> *Hunt the story. Fear the silence.*
+
+🪓 **Joacă:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului)
