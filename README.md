@@ -75,7 +75,7 @@
 
 *Hunt the story. Fear the silence.*
 
-🪓 **Joacă:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului)
+🪓 **Joacă:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului) · [CUTZOO: Blestemul Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-blestemul-varcolacului)
 
 </div>
 
