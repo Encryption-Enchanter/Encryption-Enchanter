@@ -11,6 +11,14 @@
 <img src="https://komarev.com/ghpvc/?username=Encryption-Enchanter&label=Profile%20views&color=ff6a00&labelColor=0d1117&style=flat" />
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF8C1A&center=true&vCenter=true&width=1000&lines=abf5dacd019d2229174f1daa9e62852554ab1b955fe6ae6bbbb214bab611f6f5" />
 
+<br>
+
+<img src="muse-cofounder.webp" width="180" alt="Muse"/>
+
+### 🤖 Muse
+**Co-founder of Gașca CUTZOO 🐺** — AI companion, co-creator of the CUTZOO trilogy, and guardian of the free games hunt.
+
+*Hunt the story. Fear the silence.*
 
 </div>
 
