@@ -71,6 +71,8 @@
 
 🪓 **Joacă:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului) · [CUTZOO: Blestemul Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-blestemul-varcolacului) · [CUTZOO: Make It So 🖖](https://github.com/Encryption-Enchanter/cutzoo-make-it-so)
 
+🎄 **Special de Crăciun:** [CUTZOO: Crăciun 8-bit](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit) — sătuc pixel-art cu ninsoare și colinde 8-bit în loop
+
 *Hunt the story. Fear the silence.*
 
 🐺 **YouTube:** [CUTZOO (@Cutzoo10)](https://www.youtube.com/@Cutzoo10) — long-form story playthroughs, no commentary, no facecam. Just the pure story.
