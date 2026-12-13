@@ -73,6 +73,8 @@
 
 🎄 **Special de Crăciun:** [CUTZOO: Crăciun 8-bit](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit) — sătuc pixel-art cu ninsoare și colinde 8-bit în loop
 
+🎄 **Special de Crăciun 2:** [CUTZOO: Pomul ASCII 3D](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d) — brad din caractere ASCII care se rotește în browser
+
 *Hunt the story. Fear the silence.*
 
 🐺 **YouTube:** [CUTZOO (@Cutzoo10)](https://www.youtube.com/@Cutzoo10) — long-form story playthroughs, no commentary, no facecam. Just the pure story.
