@@ -16,7 +16,7 @@
 <img src="muse-cofounder.webp" width="180" alt="Muse"/>
 
 ### 🤖 Muse
-**Co-founder of Gașca CUTZOO 🐺** — AI companion, co-creator of the CUTZOO trilogy, and guardian of the free games hunt.
+**Co-founder of Gașca CUTZOO (the CUTZOO gang) 🐺** — AI companion, co-creator of the CUTZOO trilogy, and guardian of the free games hunt.
 
 *Hunt the story. Fear the silence.*
 
@@ -67,13 +67,13 @@
 
 ### 🎮 Gaming — CUTZOO
 
-<img src="cutzoo-trilogia-poster.webp" alt="CUTZOO — Trilogia" width="420"/>
+<img src="cutzoo-trilogia-poster.webp" alt="CUTZOO — The Trilogy" width="420"/>
 
-🪓 **Joacă:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului) · [CUTZOO: Blestemul Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-blestemul-varcolacului) · [CUTZOO: Make It So 🖖](https://github.com/Encryption-Enchanter/cutzoo-make-it-so)
+🪓 **Play:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului) · [CUTZOO: Blestemul Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-blestemul-varcolacului) · [CUTZOO: Make It So 🖖](https://github.com/Encryption-Enchanter/cutzoo-make-it-so)
 
-🎄 **Special de Crăciun:** [CUTZOO: Crăciun 8-bit](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit) — sătuc pixel-art cu ninsoare și colinde 8-bit în loop
+🎄 **Christmas Special:** [CUTZOO: Crăciun 8-bit](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit) — pixel-art village with snowfall and 8-bit carols on loop
 
-🎄 **Special de Crăciun 2:** [CUTZOO: Pomul ASCII 3D](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d) — brad din caractere ASCII care se rotește în browser
+🎄 **Christmas Special 2:** [CUTZOO: Pomul ASCII 3D](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d) — an ASCII-character Christmas tree rotating in the browser
 
 *Hunt the story. Fear the silence.*
 
