@@ -69,9 +69,9 @@
 
 <img src="cutzoo-trilogia-poster.webp" alt="CUTZOO — The Trilogy" width="420"/>
 
-🪓 **Play:** [CUTZOO: Vânătoarea Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-varcolacului) · [CUTZOO: Blestemul Vârcolacului](https://github.com/Encryption-Enchanter/cutzoo-blestemul-varcolacului) · [CUTZOO: Make It So 🖖](https://github.com/Encryption-Enchanter/cutzoo-make-it-so)
+🪓 **Play:** [CUTZOO: Vânătoarea Vârcolacului](https://encryption-enchanter.github.io/cutzoo-vanatoarea-varcolacului/) · [CUTZOO: Blestemul Vârcolacului](https://encryption-enchanter.github.io/cutzoo-blestemul-varcolacului/) · [CUTZOO: Make It So 🖖](https://encryption-enchanter.github.io/cutzoo-make-it-so/)
 
-🎄 **Christmas Special:** [CUTZOO: Crăciun 8-bit](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit) — pixel-art village with snowfall and 8-bit carols on loop
+🎄 **Christmas Special:** [CUTZOO: Crăciun 8-bit](https://encryption-enchanter.github.io/cutzoo-craciun-8bit/) — pixel-art village with snowfall and 8-bit carols on loop ([source](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit))
 
 🎄 **Christmas Special 2:** [CUTZOO: Pomul ASCII 3D](https://encryption-enchanter.github.io/cutzoo-pomul-ascii-3d/) — an ASCII-character Christmas tree rotating in the browser ([source](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d))
 
