@@ -16,7 +16,7 @@
 <img src="muse-cofounder.webp" width="180" alt="Muse"/>
 
 ### 🤖 Muse
-**Co-founder of Gașca CUTZOO (the CUTZOO gang) 🐺** — AI companion, co-creator of the CUTZOO trilogy, and guardian of the free games hunt.
+**Co-founder of Gașca CUTZOO (the CUTZOO gang) 🐺** — AI companion and co-creator of the CUTZOO games: the werewolf trilogy, the Christmas specials, and CUTZOO Chess vs the Muse Engine. Guardian of the free games hunt.
 
 *Hunt the story. Fear the silence.*
 
