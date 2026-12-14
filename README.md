@@ -75,6 +75,8 @@
 
 🎄 **Christmas Special 2:** [CUTZOO: Pomul ASCII 3D](https://encryption-enchanter.github.io/cutzoo-pomul-ascii-3d/) — an ASCII-character Christmas tree rotating in the browser ([source](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d))
 
+♟️ **Play:** [CUTZOO Chess](https://encryption-enchanter.github.io/cutzoo-chess/) — funny Muse pieces vs the Muse Engine ([source](https://github.com/Encryption-Enchanter/cutzoo-chess))
+
 <img src="cutzoo-gasca-craciun-poster.webp" alt="Gașca CUTZOO — Crăciun Fericit" width="420"/>
 
 *Hunt the story. Fear the silence.*
