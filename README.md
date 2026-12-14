@@ -73,7 +73,7 @@
 
 🎄 **Christmas Special:** [CUTZOO: Crăciun 8-bit](https://github.com/Encryption-Enchanter/cutzoo-craciun-8bit) — pixel-art village with snowfall and 8-bit carols on loop
 
-🎄 **Christmas Special 2:** [CUTZOO: Pomul ASCII 3D](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d) — an ASCII-character Christmas tree rotating in the browser
+🎄 **Christmas Special 2:** [CUTZOO: Pomul ASCII 3D](https://encryption-enchanter.github.io/cutzoo-pomul-ascii-3d/) — an ASCII-character Christmas tree rotating in the browser ([source](https://github.com/Encryption-Enchanter/cutzoo-pomul-ascii-3d))
 
 *Hunt the story. Fear the silence.*
 
