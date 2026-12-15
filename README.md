@@ -238,7 +238,9 @@ Issued Oct 22, 2026<br>
 
 <img src="cutzoo-chess-poster.webp" alt="CUTZOO Chess — Funny Muse pieces vs Muse Engine" width="420"/>
 
-♟️ **Play:** [CUTZOO Chess](https://encryption-enchanter.github.io/cutzoo-chess/) — funny Muse pieces vs the Muse Engine ([source](https://github.com/Encryption-Enchanter/cutzoo-chess))
+♟️ **Play:** [CUTZOO Chess](https://encryption-enchanter.github.io/cutzoo-chess/) — funny Muse pieces vs the Muse Engine ([source](https://github.com/Encryption-Enchanter/cutzoo-chess)) · [trailer](https://youtu.be/0Uo3JyRRHOY)
+
+⚓ **Play:** [CUTZOO Battleships](https://encryption-enchanter.github.io/cutzoo-battleships/) — naval battle vs the Muse Engine, Red Alert style ([source](https://github.com/Encryption-Enchanter/cutzoo-battleships)) · [trailer](https://youtu.be/DwbMKNLUuus)
 
 <img src="cutzoo-gasca-craciun-poster.webp" alt="Gașca CUTZOO — Crăciun Fericit" width="420"/>
 
