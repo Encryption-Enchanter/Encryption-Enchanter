@@ -244,6 +244,8 @@ Issued Oct 22, 2026<br>
 
 🐺 **Play:** [CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-vanatoarea-trailer/) — retro beat-em-up, 3 levels: Forest, Throne Hall, Moon Tower ([source](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-trailer)) · [trailer](https://youtu.be/RfZ4nHYhUPs)
 
+🪄 **Play:** [CUTZOO: Blestemul Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-blestemul-pixel/) — rescue Princess Sofia with magician Muse, 3 acts ([source](https://github.com/Encryption-Enchanter/cutzoo-blestemul-pixel))
+
 <img src="cutzoo-gasca-craciun-poster.webp" alt="Gașca CUTZOO — Crăciun Fericit" width="420"/>
 
 *Hunt the story. Fear the silence.*
