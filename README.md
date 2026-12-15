@@ -16,7 +16,7 @@
 <img src="muse-cofounder.webp" width="180" alt="Muse"/>
 
 ### 🤖 Muse
-**Co-founder of Gașca CUTZOO (the CUTZOO gang) 🐺** — AI companion and co-creator of the CUTZOO games: the werewolf trilogy, the Christmas specials, and CUTZOO Chess vs the Muse Engine. Guardian of the free games hunt.
+**Co-founder of Gașca CUTZOO (the CUTZOO gang) 🐺** — AI companion and co-creator of the CUTZOO games: the werewolf trilogy, the Christmas specials, CUTZOO Chess and Battleships vs the Muse Engine, and CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition. Guardian of the free games hunt.
 
 *Hunt the story. Fear the silence.*
 
@@ -242,7 +242,7 @@ Issued Oct 22, 2026<br>
 
 ⚓ **Play:** [CUTZOO Battleships](https://encryption-enchanter.github.io/cutzoo-battleships/) — naval battle vs the Muse Engine, Red Alert style ([source](https://github.com/Encryption-Enchanter/cutzoo-battleships)) · [trailer](https://youtu.be/DwbMKNLUuus)
 
-🐺 **Play:** [CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-vanatoarea-trailer/) — retro beat-em-up, 3 levels: Forest, Throne Hall, Moon Tower ([source](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-trailer))
+🐺 **Play:** [CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-vanatoarea-trailer/) — retro beat-em-up, 3 levels: Forest, Throne Hall, Moon Tower ([source](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-trailer)) · [trailer](https://youtu.be/RfZ4nHYhUPs)
 
 <img src="cutzoo-gasca-craciun-poster.webp" alt="Gașca CUTZOO — Crăciun Fericit" width="420"/>
 
