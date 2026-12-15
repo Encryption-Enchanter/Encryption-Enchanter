@@ -242,7 +242,11 @@ Issued Oct 22, 2026<br>
 
 ⚓ **Play:** [CUTZOO Battleships](https://encryption-enchanter.github.io/cutzoo-battleships/) — naval battle vs the Muse Engine, Red Alert style ([source](https://github.com/Encryption-Enchanter/cutzoo-battleships)) · [trailer](https://youtu.be/DwbMKNLUuus)
 
+<img src="cutzoo-vanatoarea-pixel-poster.webp" alt="CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition" width="420"/>
+
 🐺 **Play:** [CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-vanatoarea-trailer/) — retro beat-em-up, 3 levels: Forest, Throne Hall, Moon Tower ([source](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-trailer)) · [trailer](https://youtu.be/RfZ4nHYhUPs)
+
+<img src="cutzoo-blestemul-pixel-poster.webp" alt="CUTZOO: Blestemul Vârcolacului — Pixel-Art Edition" width="420"/>
 
 🪄 **Play:** [CUTZOO: Blestemul Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-blestemul-pixel/) — rescue Princess Sofia with magician Muse, 3 acts ([source](https://github.com/Encryption-Enchanter/cutzoo-blestemul-pixel))
 
