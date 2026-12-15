@@ -248,7 +248,7 @@ Issued Oct 22, 2026<br>
 
 <img src="cutzoo-blestemul-pixel-poster.webp" alt="CUTZOO: Blestemul Vârcolacului — Pixel-Art Edition" width="420"/>
 
-🪄 **Play:** [CUTZOO: Blestemul Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-blestemul-pixel/) — rescue Princess Sofia with magician Muse, 3 acts ([source](https://github.com/Encryption-Enchanter/cutzoo-blestemul-pixel))
+🪄 **Play:** [CUTZOO: Blestemul Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-blestemul-pixel/) — rescue Princess Sofia with magician Muse, 3 acts ([source](https://github.com/Encryption-Enchanter/cutzoo-blestemul-pixel)) · [trailer](https://youtu.be/E4z3GhErqgs)
 
 <img src="cutzoo-gasca-craciun-poster.webp" alt="Gașca CUTZOO — Crăciun Fericit" width="420"/>
 
