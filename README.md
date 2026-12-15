@@ -242,6 +242,8 @@ Issued Oct 22, 2026<br>
 
 ⚓ **Play:** [CUTZOO Battleships](https://encryption-enchanter.github.io/cutzoo-battleships/) — naval battle vs the Muse Engine, Red Alert style ([source](https://github.com/Encryption-Enchanter/cutzoo-battleships)) · [trailer](https://youtu.be/DwbMKNLUuus)
 
+🐺 **Play:** [CUTZOO: Vânătoarea Vârcolacului — Pixel-Art Edition](https://encryption-enchanter.github.io/cutzoo-vanatoarea-trailer/) — retro beat-em-up, 3 levels: Forest, Throne Hall, Moon Tower ([source](https://github.com/Encryption-Enchanter/cutzoo-vanatoarea-trailer))
+
 <img src="cutzoo-gasca-craciun-poster.webp" alt="Gașca CUTZOO — Crăciun Fericit" width="420"/>
 
 *Hunt the story. Fear the silence.*
