@@ -1,11 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a0f00,100:ff6a00&height=220&section=header&text=Encryption-Enchanter&fontSize=42&fontColor=ff8c1a&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Ethical%20Hacker%20%7C%20CUTZOO%20%F0%9F%90%BA&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a0f00,100:ff6a00&height=220&section=header&text=Encryption-Enchanter&fontSize=42&fontColor=ff8c1a&animation=fadeIn&fontAlignY=38&desc=Cisco%20Certified%20%7C%20Cybersecurity%20%7C%20Ethical%20Hacker&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="cutzoo-banner.webp" width="100%" alt="CUTZOO — Hunt the story. Fear the silence."/>
 <br>
-
-### Cisco Certified | Cybersecurity | Ethical Hacker
 
 *Hackers don't break in, they log in*
 <img src="https://komarev.com/ghpvc/?username=Encryption-Enchanter&label=Profile%20views&color=ff6a00&labelColor=0d1117&style=flat" />
