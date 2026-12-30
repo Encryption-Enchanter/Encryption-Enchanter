@@ -27,7 +27,7 @@
 
 ### 🌍 Live Cyber Threat Map
 
-<a href="https://encryption-enchanter.github.io/cyber-threat-map/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a0f00,100:ff6a00&height=140&section=header&text=Live%20Cyber%20Threat%20Map&fontSize=34&fontColor=ff8c1a&animation=fadeIn&fontAlignY=42&desc=Real-time%20cyberthreats%20around%20the%20world&descAlignY=68&descSize=16" width="100%" alt="Live Cyber Threat Map"/></a>
+<a href="https://encryption-enchanter.github.io/cyber-threat-map/"><img src="cyber-threat-map-banner.webp" width="100%" alt="Live Cyber Threat Map — real-time attacks around the world"/></a>
 
 **[▶️ Open the live map](https://encryption-enchanter.github.io/cyber-threat-map/)**
 
